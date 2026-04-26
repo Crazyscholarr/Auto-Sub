@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# API key & config nhạy cảm
+gui_settings.json
+.env
+*.key
+
+# File lớn / cache
+*.onnx
+piper_voices/
+audio_models/
+_voice_temp/
+_piper_temp/
+*.wav
+*.mp3
+*.mp4
+*.mkv
+
+# Logs
+*.log
+
+# Thư mục tạm
+.DS_Store
+Thumbs.db
